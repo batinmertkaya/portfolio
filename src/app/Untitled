@@ -1,0 +1,2 @@
+mkdir -p src/components/ui src/components/home src/components/projects src/components/blog src/data
+touch src/components/ui/GradientBlinds.jsx src/components/ui/GradientBlinds.css src/components/ui/HeroBackground.tsx src/components/ui/Navbar.tsx src/data/projects.ts src/data/blog.ts
